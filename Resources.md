@@ -1,0 +1,1 @@
+Below follows a list of resources that have proven useful during development of this project.
