@@ -15,6 +15,7 @@ Below follows a list of resources that have been proven useful during developmen
 * https://stackoverflow.com/questions/51577388/in-mongodb-go-driver-how-to-marshal-unmarshal-bson-in-to-a-struct
 * https://hub.docker.com/_/mongo/
 * https://www.compose.com/articles/mongodb-and-go-moving-on-from-mgo/
+* https://blog.codeship.com/building-minimal-docker-containers-for-go-applications/
 
 ### Client
 * https://github.com/vuejs/awesome-vue
