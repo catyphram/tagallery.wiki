@@ -24,3 +24,4 @@ Below follows a list of resources that have been proven useful during developmen
 (Don't use the injector for the actions, though. Rather use the jest `__mocks__` as described in the link above.)
 * https://vuematerial.io/components/app/
 * https://stackoverflow.com/questions/51982139/how-to-use-computed-props-in-vue-js-with-typescript
+* https://medium.com/front-end-hacking/vues-v-model-directive-vs-sync-modifier-d1f83957c57c
