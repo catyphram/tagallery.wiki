@@ -17,6 +17,7 @@ Below follows a list of resources that have been proven useful during developmen
 * https://www.compose.com/articles/mongodb-and-go-moving-on-from-mgo/
 * https://blog.codeship.com/building-minimal-docker-containers-for-go-applications/
 * https://docs.docker.com/develop/develop-images/multistage-build/
+* https://stackoverflow.com/questions/49927650/flag-in-test-causes-other-tests-to-fail-to-run
 
 ### Client
 * https://github.com/vuejs/awesome-vue
