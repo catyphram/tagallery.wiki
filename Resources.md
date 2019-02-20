@@ -1,6 +1,8 @@
 Below follows a list of resources that have been proven useful during development of this project.
 
 ### API
+* https://github.com/golang/go/wiki/CodeReviewComments
+* https://golang.org/doc/effective_go.html
 * https://github.com/golang/go/wiki/Modules
 * https://github.com/mongodb/mongo-go-driver
 * https://medium.com/@povilasve/go-advanced-tips-tricks-a872503ac859
